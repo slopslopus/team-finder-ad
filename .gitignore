@@ -146,3 +146,6 @@ dmypy.json
 .ruff_cache/
 
 *.Identifier
+.venv/
+media/
+*.sqlite3
